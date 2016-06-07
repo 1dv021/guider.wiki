@@ -1,5 +1,3 @@
-# Så kommer du igång med ditt repo för övningsuppgifterna
-
 Här hittar du anvisningar som visar dig steg för steg de olika moment du är tvungen att utföra för att skapa förutsättningar för ditt arbete med kursens övningsuppgifter.
 
 > För att kunna följa denna guide behöver du tillgång till internet, ett GitHub-konto samt ett privat repositorium under organisationen på https://github.com/1dv021. 
